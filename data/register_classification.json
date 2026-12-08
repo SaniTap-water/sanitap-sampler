@@ -1,6 +1,6 @@
 {
  "note": "Fleet classification copied from the weekly water report build (tools/sampler_fleet.py): water-point id -> class only.",
- "checked": "2026-12-07",
+ "checked": "2026-12-08",
  "group_records": 943,
  "counts": {
   "excluded": 16,
