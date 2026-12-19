@@ -3,3 +3,10 @@ node_modules/
 data/real/
 records/
 sampler.local.json
+
+# Secrets: never commit (security audit CA-20261219-01, SA-15)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
